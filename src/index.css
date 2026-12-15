@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Balsamiq Sans", "Comic Sans MS", cursive, sans-serif;
+  --font-hand: "Comic Neue", "Comic Sans MS", cursive, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #f3efe6;
+    color: #2f231a;
+    font-family: var(--font-hand);
+    font-weight: 700;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+.font-card-display {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.font-card-hand {
+  font-family: var(--font-hand);
+  font-weight: 700;
+}

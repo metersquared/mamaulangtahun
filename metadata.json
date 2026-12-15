@@ -1,0 +1,6 @@
+{
+  "name": "Storybook Birthday Card",
+  "description": "Interactive watercolor-style vertical digital birthday card with click-to-open reveal, confetti animation, and customizable recipient and message props.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

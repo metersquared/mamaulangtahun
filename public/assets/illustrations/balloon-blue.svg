@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 140" fill="none">
+  <ellipse cx="45" cy="46" rx="28" ry="34" fill="#ADCBE8" stroke="#7FA3C7" stroke-width="1.8"/>
+  <ellipse cx="35" cy="34" rx="6" ry="11" transform="rotate(-20 35 34)" fill="#D6E8F8" opacity="0.75"/>
+  <polygon points="45,80 40,87 50,87" fill="#8DB0D2"/>
+  <path d="M45 87 Q52 110 43 134" stroke="#9A8E82" stroke-width="1.5" fill="none"/>
+</svg>
